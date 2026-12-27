@@ -1,24 +1,69 @@
-Hi, I'm Soham 👋
+<div align="center">
 
-Software Developer | Full-Stack Development | AI & Automation
+# Soham Dhuri
 
-I build web applications, automation systems and data-driven solutions
-using PHP, Laravel, Python, C#, MySQL and SQL Server.
+### Software Developer · Data Analyst · Football Data Analysis
 
-Currently working on:
-• Web application development
-• Full-stack systems
-• CRM & business automation
-• AI-powered applications
+Thane, Maharashtra, India · B.Tech Computer Engineering (2025)
 
-Tech Stack
-PHP • Laravel • Python • C# • JavaScript • MySQL • SQL Server • Flutter
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-dhuri-79920936b)
+[![Football Data Analysis](https://img.shields.io/badge/Featured-Football%20Data%20Analysis-1a7f37?style=flat-square)](https://github.com/sohamDLuffy/football-data-analysis)
 
-Featured Projects
-🚀 CRM Sales Automation System
-🎓 E-Training Module
-🤖 JARVIS Voice Assistant
-📈 Algorithmic Trading Bot
+</div>
 
-Connect with me
-LinkedIn- https://www.linkedin.com/in/soham-dhuri-79920936b/| Email sohamdhuri77@gmail.com| Portfolio
+I build web applications and turn data into decisions someone can act on. I love football as a sport and I'm an active Fantasy Premier League (FPL) player — so alongside my software and data work, I'm building toward a career in **football data analysis**, with reproducible Python projects on real public data.
+
+**Open to work:** immediate joiner for Data Analyst, Software Developer and Football Data Analyst roles in Mumbai / Thane / Navi Mumbai or remote (India).
+
+---
+
+## ⚽ Featured projects
+
+| Project | Question it answers | Tools | Evidence |
+|---|---|---|---|
+| [FPL Player Value Analysis](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/fpl-player-value) | Which Premier League players offer the best value and attacking threat per 90? | Python, official FPL API | 689 players; De Cuyper best value at 19.83 pts/£m, Haaland most points but 160th of 293 on value |
+| [Match Outcome Predictor](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/match-outcome-predictor) | Can pre-match team data predict Home / Draw / Away? | Python, scikit-learn, Elo | 3,200 real matches; 47.4% held-out accuracy, log loss 1.033 vs 42.6% always-home baseline |
+
+Each project ships with its data source, methodology, limitations, a standalone dashboard and run instructions — including where a simpler baseline beat the ML model. No invented numbers.
+
+## 🛠️ Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+- **Languages:** PHP, Python, C#, JavaScript, SQL
+- **Web:** Laravel, React.js, HTML, CSS, REST / third-party API integration
+- **Data:** MySQL, SQL Server, Power BI, Excel, machine learning (scikit-learn)
+- **Tools & cloud:** AWS, Git, Android Studio, Figma
+
+## 🔭 Current focus
+
+- Football analytics: xGI-per-90 value modelling, Elo ratings, probabilistic match prediction
+- Data analyst craft: clean pipelines, honest evaluation, dashboards that answer one clear question
+- Software delivery: functional/UAT testing, API integrations, release tracking
+
+## 💼 Experience
+
+- **IT Project Coordinator** — Rainbow Group of Companies, Thane (Jun–Dec 2026): functional/UAT testing, defect logging, API integrations, release tracking
+- **Jr Web Developer Executive** — Digikraf, Thane (Feb–Jun 2026)
+- **Software Developer** — Suvarna Constructions, Thane (Jan–May 2025): PHP/Laravel/MySQL e-training platform; C#/SQL Server CRM automation reducing manual data entry by 50%
+
+## 🎓 Education & certifications
+
+- B.Tech Computer Engineering, Ramrao Adik Institute of Technology (2025)
+- AWS Academy Cloud Architecting
+- Harvard Business School — Business Analytics
+
+## 📫 Connect
+
+- LinkedIn: [linkedin.com/in/soham-dhuri-79920936b](https://www.linkedin.com/in/soham-dhuri-79920936b)
+- Football projects: [github.com/sohamDLuffy/football-data-analysis](https://github.com/sohamDLuffy/football-data-analysis)
