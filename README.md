@@ -1,14 +1,18 @@
 <div align="center">
 
+**SOHAM DHURI · PORTFOLIO**
+
 # Soham Dhuri
 
 ### Software Developer · Data Analyst · Football Data Analysis
 
 Thane, Maharashtra, India · B.Tech Computer Engineering (2025)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-dhuri-79920936b)
-[![Football Data Analysis](https://img.shields.io/badge/Featured-Football%20Data%20Analysis-1a7f37?style=flat-square)](https://github.com/sohamDLuffy/football-data-analysis)
-[![Software Engineering Portfolio](https://img.shields.io/badge/Featured-Software%20Engineering%20Portfolio-8250df?style=flat-square)](https://github.com/sohamDLuffy/software-engineering-portfolio)
+![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=white) ![PHP / Laravel](https://img.shields.io/badge/PHP%20/%20Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0B1220?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-0B1220?style=flat-square&logo=powerbi&logoColor=white) ![tests: 196](https://img.shields.io/badge/tests-196-0E9F6E?style=flat-square&labelColor=1E293B)
+
+[LinkedIn](https://www.linkedin.com/in/soham-dhuri-79920936b) · [Football Data Analysis](https://github.com/sohamDLuffy/football-data-analysis) · [Software Engineering Portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
+
+[Featured projects](#featured-projects) · [Software projects](#software-engineering-projects) · [Design & UX](#design--ux) · [Testing](#testing) · [Tech stack](#tech-stack)
 
 </div>
 
@@ -18,7 +22,17 @@ I build web applications and turn data into decisions someone can act on. I love
 
 ---
 
-## ⚽ Featured projects
+## At a glance
+
+| | |
+|---|---|
+| Football analytics | 5 projects on real public data — xG, scouting, optimisation, prediction, player value |
+| Software engineering | 2 full-stack clean-room recreations — Laravel eLearning platform, FastAPI/SQL CRM |
+| Dashboards | 7 standalone single-file HTML dashboards/demos, no server needed to preview |
+| Tests | **196 total** — 122 football · 46 CRM · 28 E-Training |
+| Principle | Honest evaluation, no invented numbers, limitations documented |
+
+## Featured projects
 
 | Project | Question it answers | Tools | Evidence |
 |---|---|---|---|
@@ -30,55 +44,76 @@ I build web applications and turn data into decisions someone can act on. I love
 
 Each project ships with its data source, methodology, limitations, a standalone dashboard and run instructions — including where a simpler baseline beat the ML model. No invented numbers.
 
-## 💻 Software engineering projects
+## Software engineering projects
 
 From my resume, rebuilt as clean-room recreations (original company code/data not included):
 
 | Project | What it does | Tools | Highlights |
 |---|---|---|---|
-| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | Internal eLearning platform for new-recruit onboarding | PHP, Laravel, MySQL | Role-based dashboards (Admin/Trainer/Recruit), sequential module locking, randomised quizzes with tab-switch prevention, certification workflows, admin CMS |
-| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | CRM automating lead tracking, follow-ups and sales pipelines | Python, FastAPI, SQL | Lead pipeline, overdue follow-up escalation, inventory/orders, KPI dashboards via explicit SQL, CSV import/export, audit log; 24 tests passing |
+| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | Internal eLearning platform for new-recruit onboarding | PHP, Laravel, MySQL | Role-based dashboards (Admin/Trainer/Recruit), sequential module locking, randomised quizzes with tab-switch prevention, certification workflows, admin CMS; **28 tests** |
+| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | CRM automating lead tracking, follow-ups and sales pipelines | Python, FastAPI, SQL | Lead pipeline, overdue follow-up escalation, inventory/orders, KPI dashboards via explicit SQL, CSV import/export, audit log; **46 tests** |
 
 Full repo: [software-engineering-portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
 
-## 🛠️ Tech stack
+## Design & UX
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-00758F?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+One design language across both portfolios, so the work reads as a single
+body of work rather than seven unrelated repos:
+
+| Element | Choice |
+|---|---|
+| Colour | Dark premium base — deep-navy surfaces (`#0B1020`–`#0F172A`), slate cards, off-white text, muted blue-grey secondary text; a single restrained accent per project (emerald, gold, indigo) for the headline signal |
+| Typography | Native system stacks (`system-ui, -apple-system, "Segoe UI", Roboto`), Inter in the E-Training demo — instant rendering, works offline, tabular numbers in data tables |
+| Layout | KPI cards first, the chart that answers the question second, supporting tables last; clear heading hierarchy and tables over walls of text in every README |
+| Interactivity | Every project ships a standalone HTML dashboard (inline CSS/JS/SVG, no CDN): filters, player/team selectors, radar/scatter explorers, shot maps, kanban and role-dashboard previews |
+
+## Testing
+
+| Area | Tests |
+|---|---|
+| [Football Data Analysis](https://github.com/sohamDLuffy/football-data-analysis) (5 projects) | **122** |
+| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | **46** |
+| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | **28** |
+| **Total** | **196** |
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0B1220?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-0B1220?style=flat-square&logo=powerbi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-0B1220?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-0B1220?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0B1220?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=white)
 
 - **Languages:** PHP, Python, C#, JavaScript, SQL
 - **Web:** Laravel, React.js, HTML, CSS, REST / third-party API integration
 - **Data:** MySQL, SQL Server, Power BI, Excel, machine learning (scikit-learn)
 - **Tools & cloud:** AWS, Git, Android Studio, Figma
 
-## 🔭 Current focus
+## Current focus
 
 - Football analytics: xG modelling on event data, player similarity/scouting, squad optimisation, Elo ratings, probabilistic prediction
 - Data analyst craft: clean pipelines, honest evaluation, dashboards that answer one clear question
 - Software delivery: functional/UAT testing, API integrations, release tracking
 
-## 💼 Experience
+## Experience
 
 - **IT Project Coordinator** — Rainbow Group of Companies, Thane (Jun–Dec 2026): functional/UAT testing, defect logging, API integrations, release tracking
 - **Jr Web Developer Executive** — Digikraf, Thane (Feb–Jun 2026)
 - **Software Developer** — Suvarna Constructions, Thane (Jan–May 2025): PHP/Laravel/MySQL e-training platform; C#/SQL Server CRM automation reducing manual data entry by 50%
 
-## 🎓 Education & certifications
+## Education & certifications
 
 - B.Tech Computer Engineering, Ramrao Adik Institute of Technology (2025)
 - AWS Academy Cloud Architecting
 - Harvard Business School — Business Analytics
 
-## 📫 Connect
+## Connect
 
 - LinkedIn: [linkedin.com/in/soham-dhuri-79920936b](https://www.linkedin.com/in/soham-dhuri-79920936b)
 - Football projects: [github.com/sohamDLuffy/football-data-analysis](https://github.com/sohamDLuffy/football-data-analysis)
