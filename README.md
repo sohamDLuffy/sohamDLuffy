@@ -8,6 +8,7 @@ Thane, Maharashtra, India · B.Tech Computer Engineering (2025)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-dhuri-79920936b)
 [![Football Data Analysis](https://img.shields.io/badge/Featured-Football%20Data%20Analysis-1a7f37?style=flat-square)](https://github.com/sohamDLuffy/football-data-analysis)
+[![Software Engineering Portfolio](https://img.shields.io/badge/Featured-Software%20Engineering%20Portfolio-8250df?style=flat-square)](https://github.com/sohamDLuffy/software-engineering-portfolio)
 
 </div>
 
@@ -28,6 +29,17 @@ I build web applications and turn data into decisions someone can act on. I love
 | [FPL Player Value Analysis](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/fpl-player-value) | Which players offer best value and threat per 90? | Python, official FPL API | 689 players; De Cuyper 19.83 pts/£m, Haaland most points but 160th of 293 on value |
 
 Each project ships with its data source, methodology, limitations, a standalone dashboard and run instructions — including where a simpler baseline beat the ML model. No invented numbers.
+
+## 💻 Software engineering projects
+
+From my resume, rebuilt as clean-room recreations (original company code/data not included):
+
+| Project | What it does | Tools | Highlights |
+|---|---|---|---|
+| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | Internal eLearning platform for new-recruit onboarding | PHP, Laravel, MySQL | Role-based dashboards (Admin/Trainer/Recruit), sequential module locking, randomised quizzes with tab-switch prevention, certification workflows, admin CMS |
+| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | CRM automating lead tracking, follow-ups and sales pipelines | Python, FastAPI, SQL | Lead pipeline, overdue follow-up escalation, inventory/orders, KPI dashboards via explicit SQL, CSV import/export, audit log; 24 tests passing |
+
+Full repo: [software-engineering-portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
 
 ## 🛠️ Tech stack
 
@@ -70,3 +82,4 @@ Each project ships with its data source, methodology, limitations, a standalone 
 
 - LinkedIn: [linkedin.com/in/soham-dhuri-79920936b](https://www.linkedin.com/in/soham-dhuri-79920936b)
 - Football projects: [github.com/sohamDLuffy/football-data-analysis](https://github.com/sohamDLuffy/football-data-analysis)
+- Software projects: [github.com/sohamDLuffy/software-engineering-portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
