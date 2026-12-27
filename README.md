@@ -21,8 +21,11 @@ I build web applications and turn data into decisions someone can act on. I love
 
 | Project | Question it answers | Tools | Evidence |
 |---|---|---|---|
-| [FPL Player Value Analysis](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/fpl-player-value) | Which Premier League players offer the best value and attacking threat per 90? | Python, official FPL API | 689 players; De Cuyper best value at 19.83 pts/£m, Haaland most points but 160th of 293 on value |
+| [xG Shot Quality Model](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/xg-shot-quality-model) | How likely is a shot to score, from pre-shot context? | Python, StatsBomb event data, XGBoost/scikit-learn | 9,908 shots; Random Forest log loss 0.288, Logistic AUC 0.788, calibrated vs StatsBomb xG benchmark; freeze-frame features, leakage tests |
+| [Player Similarity & Scouting Engine](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/player-similarity-scouting-engine) | Who plays like whom, and what player archetypes exist? | Python, PCA, KMeans, cosine similarity | 293 players, 6 archetypes; Haaland→Mateta 0.967 similarity; percentile radars + CLI |
+| [FPL Squad Optimiser](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/fpl-squad-optimiser) | What is the provably optimal £100m FPL squad? | Python, integer programming (PuLP/CBC) | ILP optimum beats greedy baseline, all FPL constraints validated by tests; budget sensitivity analysis |
 | [Match Outcome Predictor](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/match-outcome-predictor) | Can pre-match team data predict Home / Draw / Away? | Python, scikit-learn, Elo | 3,200 real matches; 47.4% held-out accuracy, log loss 1.033 vs 42.6% always-home baseline |
+| [FPL Player Value Analysis](https://github.com/sohamDLuffy/football-data-analysis/tree/main/projects/fpl-player-value) | Which players offer best value and threat per 90? | Python, official FPL API | 689 players; De Cuyper 19.83 pts/£m, Haaland most points but 160th of 293 on value |
 
 Each project ships with its data source, methodology, limitations, a standalone dashboard and run instructions — including where a simpler baseline beat the ML model. No invented numbers.
 
@@ -47,7 +50,7 @@ Each project ships with its data source, methodology, limitations, a standalone 
 
 ## 🔭 Current focus
 
-- Football analytics: xGI-per-90 value modelling, Elo ratings, probabilistic match prediction
+- Football analytics: xG modelling on event data, player similarity/scouting, squad optimisation, Elo ratings, probabilistic prediction
 - Data analyst craft: clean pipelines, honest evaluation, dashboards that answer one clear question
 - Software delivery: functional/UAT testing, API integrations, release tracking
 
