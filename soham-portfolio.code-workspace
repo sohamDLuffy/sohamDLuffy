@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "name": "football-data-analysis",
+      "path": "football-data-analysis"
+    },
+    {
+      "name": "software-engineering-portfolio",
+      "path": "software-engineering-portfolio"
+    }
+  ],
+  "settings": {
+    "python.testing.pytestEnabled": true
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "bmewburn.vscode-intelephense-client",
+      "onecentlin.laravel-extension-pack"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": []
+  }
+}
