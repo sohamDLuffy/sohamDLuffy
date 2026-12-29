@@ -8,7 +8,7 @@
 
 Thane, Maharashtra, India · B.Tech Computer Engineering (2025)
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=white) ![PHP / Laravel](https://img.shields.io/badge/PHP%20/%20Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0B1220?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-0B1220?style=flat-square&logo=powerbi&logoColor=white) ![tests: 196](https://img.shields.io/badge/tests-196-0E9F6E?style=flat-square&labelColor=1E293B)
+![Python](https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=white) ![PHP / Laravel](https://img.shields.io/badge/PHP%20/%20Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0B1220?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-0B1220?style=flat-square&logo=powerbi&logoColor=white) ![tests: 305](https://img.shields.io/badge/tests-305-0E9F6E?style=flat-square&labelColor=1E293B)
 
 [LinkedIn](https://www.linkedin.com/in/soham-dhuri-79920936b) · [Football Data Analysis](https://github.com/sohamDLuffy/football-data-analysis) · [Software Engineering Portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
 
@@ -29,7 +29,7 @@ I build web applications and turn data into decisions someone can act on. I love
 | Football analytics | 5 projects on real public data — xG, scouting, optimisation, prediction, player value |
 | Software engineering | 2 full-stack clean-room recreations — Laravel eLearning platform, FastAPI/SQL CRM |
 | Dashboards | 7 standalone single-file HTML dashboards/demos, no server needed to preview |
-| Tests | **196 total** — 122 football · 46 CRM · 28 E-Training |
+| Tests | **305 total** — 209 football · 55 CRM · 41 E-Training |
 | Principle | Honest evaluation, no invented numbers, limitations documented |
 
 ## Featured projects
@@ -50,8 +50,8 @@ From my resume, rebuilt as clean-room recreations (original company code/data no
 
 | Project | What it does | Tools | Highlights |
 |---|---|---|---|
-| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | Internal eLearning platform for new-recruit onboarding | PHP, Laravel, MySQL | Role-based dashboards (Admin/Trainer/Recruit), sequential module locking, randomised quizzes with tab-switch prevention, certification workflows, admin CMS; **28 tests** |
-| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | CRM automating lead tracking, follow-ups and sales pipelines | Python, FastAPI, SQL | Lead pipeline, overdue follow-up escalation, inventory/orders, KPI dashboards via explicit SQL, CSV import/export, audit log; **46 tests** |
+| [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | Internal eLearning platform for new-recruit onboarding | PHP, Laravel, MySQL | Role-based dashboards (Admin/Trainer/Recruit), sequential module locking, randomised quizzes with tab-switch prevention, certification workflows, admin CMS; **41 tests** |
+| [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | CRM automating lead tracking, follow-ups and sales pipelines | Python, FastAPI, SQL | Lead pipeline, overdue follow-up escalation, inventory/orders, KPI dashboards via explicit SQL, CSV import/export, audit log; **55 tests** |
 
 Full repo: [software-engineering-portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
 
@@ -74,7 +74,7 @@ body of work rather than seven unrelated repos:
 | [Football Data Analysis](https://github.com/sohamDLuffy/football-data-analysis) (5 projects) | **122** |
 | [CRM Sales Automation](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/crm-sales-automation) | **46** |
 | [E-Training Module](https://github.com/sohamDLuffy/software-engineering-portfolio/tree/main/e-training-module) | **28** |
-| **Total** | **196** |
+| **Total** | **305** |
 
 ## Tech stack
 
@@ -118,3 +118,8 @@ body of work rather than seven unrelated repos:
 - LinkedIn: [linkedin.com/in/soham-dhuri-79920936b](https://www.linkedin.com/in/soham-dhuri-79920936b)
 - Football projects: [github.com/sohamDLuffy/football-data-analysis](https://github.com/sohamDLuffy/football-data-analysis)
 - Software projects: [github.com/sohamDLuffy/software-engineering-portfolio](https://github.com/sohamDLuffy/software-engineering-portfolio)
+
+
+## Proactive features (Dec 2026)
+
+Alerts & transfer planner (FPL value), lock/ban/captain/chip planner (optimiser), what-if explainability (predictor), shot explorer + finishing overperformance (xG), scout shortlist export (similarity), lead scoring/forecast (CRM), learning analytics (E-Training). Modernised accessible UI: sticky nav, empty/error/loading states, keyboard focus, responsive layouts.
